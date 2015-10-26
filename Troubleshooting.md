@@ -95,6 +95,18 @@ You can probably add breakpoints in your browser to see what's going on before t
 
 You can also add debugging statements in your own `livereload.js.erb` files (and restart Guard if you do). Just copy the `livereload.js.erb` file into your project and set the `:js_template` option in your `Guardfile`.
 
+E.g. if the page is not reloading, you can set JavaScript breakpoints at these functions:
+
+`performReload` and `performAlert`
+
+and then you can step through to see why it doesn't go where it should.
+
+In Guard::LiveReload, the last debug message may be like: `DEBUG - {:command=>"reload", :path=>"/index.html", :liveCSS=>true}`, which means the problem is in the `livereload.js` file, which for some reason crashed or decided not to reload.
+
+Maybe there are console errors in the browser?
+
+(Let me know if any more specific debugging messages would be helpful).
+
 ## Summary
 
 Anyway, I hope that helps work things out quickly. Feel free to ask questions, because other people probably also have them.
