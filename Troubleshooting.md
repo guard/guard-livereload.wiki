@@ -29,6 +29,8 @@ Once this is working, you'll see: "LiveReload is waiting for a browser to connec
 
 This only means the Guard::LiveReload plugin has finished starting up, nothing more.
 
+## What happens when you enable a LiveReload browser extension
+
 ### 3. The browser (extension) connects
 
 If you e.g. have a chrome plugin for LiveReload, then clicking the icon (in the browser's toolbar) to enable LiveReload (the black circle in the icon's middle should get "filled") the extension will try to connect with Guard::LiveReload reactor, listening on the given port (port 35729 by default).
@@ -42,6 +44,8 @@ You can have multiple browsers connect, so this doesn't say how many browsers ar
 To be sure, you can switch off the extension and on again - and another "Browser connect." should appear.
 
 Also, at this point, Guard::LiveReload sends a "hello" (literally) command to the extension, to tell it what LiveReload protocol is understood. (You should see this "hello" request in your browser's developer tools).
+
+## What happens when you edit and save a file?
 
 ### 4. A file changes
 
@@ -58,6 +62,8 @@ The first thing you should see is: "Reloading browser: foobar" (`foobar` or what
 Then Guard::LiveReload sends a "LiveReload reload command" (with info about which files changed) to each listening browser extension.
 
 The command is affected by the `liveCSS` option (to speed up reloading) and the `overrideURL` option to help the browsers work out which pages need reloading.
+
+## What happens when the extension is asked to reload the page?
 
 ### 6. The extension receives the command
 
