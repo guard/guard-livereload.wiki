@@ -49,7 +49,7 @@ Also, at this point, Guard::LiveReload sends a "hello" (literally) command to th
 
 ### 4. A file changes
 
-As in the intro, if this part doesn't work, you may want to first check the README and wiki for the (Guard project)[https://github.com/guard/guard]. Listening to files is quite a tricky feat of technology, and it's hard to work out "what's wrong" without going through a few steps (mentioned there). 
+As in the intro, if this part doesn't work, you may want to first check the README and wiki for the [Guard project](https://github.com/guard/guard). Listening to files is quite a tricky feat of technology, and it's hard to work out "what's wrong" without going through a few steps (mentioned there). 
 
 Also, specific editors may cause specific problems (each one saves files differently, which can fool Guard and Guard::Listen).
 
