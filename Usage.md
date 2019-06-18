@@ -21,7 +21,7 @@ There are 2 ways to do this:
 
 ### 2. Adding a snippet to your web page
 
-If you're using Rails or Sinatra, you may just check out: https://github.com/johnbintz/rack-livereload#readme
+If you're using Rails or Sinatra, you may just check out: https://github.com/onesupercoder/rack-livereload#readme
 
 (This automatically adds the snippet to every page served to the browser)
 
